@@ -20,11 +20,12 @@ Run with Docker
 Bash
 docker compose up --build -d
 
----
+```
 
 ### 3. `docs/project_report.md`
 
 ```markdown
+```
 # Technical Documentation
 
 ## 1. Overview & Problem Statement
